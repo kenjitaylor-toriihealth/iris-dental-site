@@ -146,8 +146,11 @@ def main():
                 warnings.append(f"{name}: unusual booking URL {m.group(1)}")
 
         # --- facts
-        if re.search(r"9:30|18:00", html):
-            errors.append(f"{name}: old opening hours (9:30 / 18:00) found")
+        # hours are 9:00-18:00 (changed 2026-12-04); 17:00 is the old closing time
+        if re.search(r"17:00", html):
+            errors.append(f"{name}: old closing time (17:00) found")
+        if re.search(r"9:30", html):
+            errors.append(f"{name}: unexpected opening time (9:30) found")
         for num in re.findall(r"tel:([+\d]+)", html):
             if num != "+81462445818":
                 errors.append(f"{name}: unexpected phone link tel:{num}")

@@ -40,7 +40,7 @@ If one of these changes, search all .html files for it and update every copy:
 - Booking link:  https://irisdental.intakeq.com/booking
 - Phone:         046-244-5818  (links use tel:+81462445818)
 - Email:         irisdentalcaregate4@gmail.com
-- Hours:         "9:00–17:00" — index.html (Access & hours section),
+- Hours:         "9:00–18:00" — index.html (Access & hours section),
                  access.html (hours table), faq.html, the footer of every page,
                  and the "openingHoursSpecification" block near the top of index.html
 - Insurance list: index.html (U.S. insurance card), faq.html

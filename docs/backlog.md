@@ -11,7 +11,7 @@
 |---|---|---|---|---|
 | A1 | Search Console に登録し sitemap.xml を送信。GA4 で `book_click` をキーイベントに設定 | 計測の土台・検索キーワードの把握 | 未着手 | docs/analytics/measurement-plan.md |
 | A2 | Google ビジネスプロフィール（GBP）の予約リンクを IntakeQ に変更（haisha-yoyaku.jp の連携解除） | 予約の取りこぼし防止 | 未着手 | オーナー／管理者権限が必要 |
-| A3 | GBP の営業時間をサイトと統一（9:00–17:00 か 9:30–18:00 か確定） | 来院・予約の混乱防止 | 保留 | 確定後にサイト・GBP・IntakeQ を同時に更新 |
+| A3 | GBP の営業時間をサイトと統一（サイトは 2026-12-04 に 9:00–18:00 へ修正。GBP は 9:30 開始と表示されているので開始時刻を確認） | 来院・予約の混乱防止 | 未着手 | サイト・GBP・IntakeQ を同じ時間に |
 | A4 | GBP の整備: 英語の説明文、カテゴリ（Dentist ほか）、写真、Website を UTM 付きURLに | 地図検索（"english speaking dentist near camp zama"）で上位表示 | 未着手 | `?utm_source=google&utm_medium=organic&utm_campaign=gbp` |
 | A5 | Google の口コミを集める（来院後の IntakeQ 自動メールに口コミリンク、院内 QR） | 地図検索の順位とクリック率 | 未着手 | 本物の口コミのみ。謝礼と引き換えにしない |
 | A6 | Apple Business Connect（Apple マップ）と Bing Places に登録 | iPhone・Bing 利用者からの来院 | 未着手 | 現在 Apple マップに医院の登録なし |

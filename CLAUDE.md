@@ -26,7 +26,7 @@
 | 正式名 | Iris Dental Medical（アイリス歯科相武台前）。旧名 Iris Dental Care（2019年開業）。日本語名はサイトに表示しない（2026-12） |
 | 住所 | Ishikawa Building 1F, 1-26-6 Sobudai, Minami-ku, Sagamihara, Kanagawa 252-0324（〒252-0324 神奈川県相模原市南区相武台1-26-6 石川ビル1F） |
 | アクセス | Sōbudai-mae 駅から徒歩5分。Camp Zama Walk-In Gate（4番ゲート）から徒歩5分・300m。提携駐車場なし（駐車券のサービスもなし）。最寄りは D-Parking Sobudai 1-chome Daiichi（Dパーキング 相武台1丁目第1、相武台1-25-1、24時間、医院から約15m・徒歩1分）。FAQ・Access では駐車場名を「D-Parking」と短く書く。駐車券は「not validated」 |
-| 診療時間 | 火〜土 9:00–17:00／日・月 休診 |
+| 診療時間 | 火〜土 9:00–18:00／日・月 休診 |
 | 祝日 | **時と場合による。「予約サイトで確認してください」と書く**（例: "Open on some Japanese national holidays — check the booking site."） |
 | 地図リンク | Google: https://www.google.com/maps?cid=15829821523006956640 ／ Apple: https://maps.apple.com/?ll=35.499552,139.4063801&q=Iris%20Dental%20Medical（Apple マップには医院の登録がないため座標で指定）。座標 35.499552, 139.4063801 |
 | 初診 | 10分ほど早めに来院。問診票は IntakeQ からオンラインで提出 |

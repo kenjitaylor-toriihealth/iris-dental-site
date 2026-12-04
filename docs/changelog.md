@@ -5,6 +5,7 @@
 
 ## 2026-12
 
+- 2026-12-04 診療時間の終了を 17:00 → 18:00 に修正（全ページのフッター / Home / Access / FAQ / 構造化データ）
 - 2026-12-04 改善バックログを更新（SEO・表示速度・スマホ・予約増の施策を整理）（docs/backlog.md）
 - 2026-12-04 上司の指摘を反映（Home）: ヒーローの見出しを2行に（like home. を2行目）、リード文を短縮。Why の「Omotenashi in every detail」を削除。治療カードのタグと説明文を削除。保険カードの注記を「As of now, we only bill TRICARE directly. We do not accept Japanese health insurance.」に変更。院長紹介の経歴文を削除。Torii の見出しを「Medical & dental, in one location」に。駐車場を「(not validated)」に。地図の「P」を削除
 - 2026-12-04 上司の指摘を反映（Treatments）: ホワイトニングの説明を短縮、「In our clinic」と予約帯（treatments-strip）を削除
