@@ -16,25 +16,25 @@
 
 - 対象は **アメリカの歯科保険を持つ患者のみ**（Camp Zama の SOFA 関係者・米軍家族・駐在者など）。日本の健康保険は扱わない。
 - そのため **日本語ページは作らない**。サイトは英語（米国式の綴り: color, center など）。
-- **予約はオンライン（IntakeQ）のみ。** 「電話で予約」を促す文言やボタンは作らない。電話番号は連絡先として掲載するだけ。迷ったら FAQ に誘導する。
+- **予約はオンライン（IntakeQ）のみ。** 「電話で予約」を促す文言やボタンは作らない。電話番号は連絡先として掲載するだけ。迷ったら FAQ に誘導する。 例外: FAQ「Can I book by phone or email?」の「質問はメールまたは電話で」は上司の指示で掲載（2026-12）。
 - 料金の具体的な数字・保険の適用範囲は、クリニックの確認なしに掲載しない（詳細は IntakeQ の予約ページにある）。
 
 ## クリニック情報（正しい情報はここ。変わったらここも更新）
 
 | 項目 | 内容 |
 |---|---|
-| 正式名 | Iris Dental Medical（アイリス歯科相武台前）。旧名 Iris Dental Care（2019年開業） |
+| 正式名 | Iris Dental Medical（アイリス歯科相武台前）。旧名 Iris Dental Care（2019年開業）。日本語名はサイトに表示しない（2026-12） |
 | 住所 | Ishikawa Building 1F, 1-26-6 Sobudai, Minami-ku, Sagamihara, Kanagawa 252-0324（〒252-0324 神奈川県相模原市南区相武台1-26-6 石川ビル1F） |
-| アクセス | Sōbudai-mae 駅から徒歩5分。Camp Zama Walk-In Gate（4番ゲート）から徒歩5分・300m。提携駐車場なし（駐車券のサービスもなし）。最寄りは D-Parking Sobudai 1-chome Daiichi（Dパーキング 相武台1丁目第1、相武台1-25-1、24時間、医院から約15m・徒歩1分） |
+| アクセス | Sōbudai-mae 駅から徒歩5分。Camp Zama Walk-In Gate（4番ゲート）から徒歩5分・300m。提携駐車場なし（駐車券のサービスもなし）。最寄りは D-Parking Sobudai 1-chome Daiichi（Dパーキング 相武台1丁目第1、相武台1-25-1、24時間、医院から約15m・徒歩1分）。FAQ・Access では駐車場名を「D-Parking」と短く書く。駐車券は「not validated」 |
 | 診療時間 | 火〜土 9:00–17:00／日・月 休診 |
 | 祝日 | **時と場合による。「予約サイトで確認してください」と書く**（例: "Open on some Japanese national holidays — check the booking site."） |
 | 地図リンク | Google: https://www.google.com/maps?cid=15829821523006956640 ／ Apple: https://maps.apple.com/?ll=35.499552,139.4063801&q=Iris%20Dental%20Medical（Apple マップには医院の登録がないため座標で指定）。座標 35.499552, 139.4063801 |
 | 初診 | 10分ほど早めに来院。問診票は IntakeQ からオンラインで提出 |
-| 予約・支払いの規約（院内の Office Policies より） | 支払いは受診当日、院内で現金または対面のクレジットカード（オンライン決済はしていない。規約書の「ONLINE PAYMENT」は現状と異なる）。**TRICARE は医院が直接請求する。** それ以外の保険は、医院が請求書類（claim form）を作成し、提出は患者が行う。変更・キャンセルは24時間前まで、それ以降・無断欠席は1回 $35（米ドル表記のまま）。10分以上の遅刻は予約を取り直すことがある。TRICARE 現役軍人の家族は毎回10分前に来院。家族でも1人1アカウント。予約の変更・キャンセルは患者が IntakeQ の「Manage Appointments」から自分でできる（管理画面で許可済み）。デポジットは廃止（掲載しない）。結果の保証・返金に関する項目はサイトに載せない |
+| 予約・支払いの規約（院内の Office Policies より） | 支払いは受診当日、院内で現金または対面のクレジットカード（オンライン決済はしていない。規約書の「ONLINE PAYMENT」は現状と異なる）。**TRICARE は医院が直接請求する。** それ以外の保険は、医院が請求書類（claim form）を作成し、提出は患者が行う。変更・キャンセルは24時間前まで、それ以降・無断欠席は1回 $35（米ドル表記のまま）。10分以上の遅刻は予約を取り直すことがある。TRICARE 現役軍人の家族は毎回10分前に来院。家族でも1人1アカウント。予約の変更・キャンセルは患者が IntakeQ の「Manage Appointments」から自分でできる（管理画面で許可済み）。デポジットは廃止（掲載しない）。結果の保証・返金に関する項目はサイトに載せない。**$35 のキャンセル料と「メールでの変更・キャンセル」はサイトに載せない**（2026-12 上司の指示。規約は予約時に署名） |
 | 予約URL | https://irisdental.intakeq.com/booking （旧 reserve.ne.jp は使わない） |
 | 電話 | 046-244-5818（リンクは `tel:+81462445818`） |
 | メール | irisdentalcaregate4@gmail.com |
-| 対応する米国保険 | TRICARE, United Concordia, Cigna, Blue Cross Blue Shield, MetLife, Delta Dental, Aetna, Aetna International, GEHA。それ以外は要相談（基本的に不可） |
+| 対応する米国保険 | TRICARE, United Concordia, Cigna, Blue Cross Blue Shield, MetLife, Delta Dental, Aetna, Aetna International, GEHA。それ以外は要相談（基本的に不可）。サイト上の表現は「We provide claim forms for …」「As of now, we only bill TRICARE directly.」に統一 |
 | 日本の保険 | 不可 |
 | 強み | Invisalign 相談は無料（3Dスキャン付き）／CT・デジタルX線を院内に完備／完全個室の診療室が3室／すべて英語で対応 |
 | 院長 | Azusa Kaneshima, DDS — Lead Dentist & Practice Director（学位は DDS で確定。DMD とは書かない） |

@@ -3,6 +3,15 @@
 数値の変化と結び付けるため、サイトを変えたら新しいものを上に1行ずつ追加する。
 形式: `- YYYY-MM-DD 内容（対象ページ）`
 
+## 2026-12
+
+- 2026-12-04 改善バックログを更新（SEO・表示速度・スマホ・予約増の施策を整理）（docs/backlog.md）
+- 2026-12-04 上司の指摘を反映（Home）: ヒーローの見出しを2行に（like home. を2行目）、リード文を短縮。Why の「Omotenashi in every detail」を削除。治療カードのタグと説明文を削除。保険カードの注記を「As of now, we only bill TRICARE directly. We do not accept Japanese health insurance.」に変更。院長紹介の経歴文を削除。Torii の見出しを「Medical & dental, in one location」に。駐車場を「(not validated)」に。地図の「P」を削除
+- 2026-12-04 上司の指摘を反映（Treatments）: ホワイトニングの説明を短縮、「In our clinic」と予約帯（treatments-strip）を削除
+- 2026-12-04 上司の指摘を反映（About）: ヒーローのリード文を削除、沿革と Why カードの「American physician」のリンクを外す
+- 2026-12-04 上司の指摘を反映（FAQ）: 保険の回答を「We provide claim forms for … As of now, we only bill TRICARE directly.」に。電話番号を問い合わせ先に追加。変更・キャンセルからメールと $35 の文を削除。子ども・日本の保険・駐車場の回答を短縮（構造化データも更新）
+- 2026-12-04 上司の指摘を反映（Access / Privacy / 全ページ）: Access のリード文から駐車場を削除、駐車場の説明を短縮、地図の「P」を削除。プライバシーポリシーの日本語名を削除し電話番号を追加。フッターの日本語名と「Medical and dental care together with Torii Health」を全ページで削除
+
 ## 2026-11
 
 - 2026-11-27 支払い方法を修正: 受診当日に院内で現金またはクレジットカード（FAQ / プライバシーポリシー）
