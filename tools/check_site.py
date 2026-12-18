@@ -146,8 +146,10 @@ def main():
                 warnings.append(f"{name}: unusual booking URL {m.group(1)}")
 
         # --- facts
-        # hours are 9:00-18:00 (changed 2026-12-04); 17:00 is the old closing time
-        if re.search(r"17:00", html):
+        # dental hours are 9:00-18:00 (changed 2026-12-04); 17:00 was the old closing time.
+        # Torii Health (medical) is shown too and closes at 17:00 on weekdays (10:00–17:00),
+        # so only a 9:00 start followed by 17:00, or "closes": "17:00" in the Dentist data, is an error.
+        if re.search(r'(?<![0-9])0?9:00\s*[–-]\s*17:00|"closes":\s*"17:00"', html):
             errors.append(f"{name}: old closing time (17:00) found")
         if re.search(r"9:30", html):
             errors.append(f"{name}: unexpected opening time (9:30) found")
