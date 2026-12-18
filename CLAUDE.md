@@ -38,7 +38,7 @@
 | 日本の保険 | 不可 |
 | 強み | Invisalign 相談は無料（3Dスキャン付き）／CT・デジタルX線を院内に完備／完全個室の診療室が3室／すべて英語で対応 |
 | 院長 | Azusa Kaneshima, DDS — Lead Dentist & Practice Director（学位は DDS で確定。DMD とは書かない） |
-| 医科連携 | Torii Health（米国で研修を受けた医師。https://www.toriihealth.org ／予約 https://toriihealth.intakeq.com/booking） |
+| 医科連携 | Torii Health（米国で研修を受けた医師。https://www.toriihealth.org ／予約 https://toriihealth.intakeq.com/booking）。医科の診療時間は 月〜金 10:00–17:00・土 13:00–16:00・日 休（Torii の Google ビジネスプロフィールの記載）。Access と Home の Access & hours に歯科と並べて表示（2026-12-17）。Torii 側の対になるページ: https://toriihealth.org/access（医科・歯科の時間を変えたら両サイトとも直す） |
 
 ## ファイル構成
 
