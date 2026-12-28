@@ -5,6 +5,7 @@
 
 ## 2026-12
 
+- 2026-12-17 Access & hours に Torii Health（医科）の診療時間（月〜金 10:00–17:00・土 13:00–16:00・日 休）を併記。Access の営業時間表に「Medical / Torii Health」の行を追加し、見出しを「Dental care: …」に。お知らせ欄から Torii の新しいアクセスページ（toriihealth.org/access、同じ表で医科が先）へリンク。Home の Access & hours の表に医科の2行を追加。Home の診療時間が 12-04 の修正直後のコミット（96ad479）で 17:00 に戻っていたため 18:00 に再修正（表・フッター・構造化データ）。check_site.py の 17:00 チェックを Torii の 10:00–17:00 で誤検知しないように変更（access.html / index.html / css/site.css / tools/check_site.py）
 - 2026-12-04 診療時間の終了を 17:00 → 18:00 に修正（全ページのフッター / Home / Access / FAQ / 構造化データ）
 - 2026-12-04 改善バックログを更新（SEO・表示速度・スマホ・予約増の施策を整理）（docs/backlog.md）
 - 2026-12-04 上司の指摘を反映（Home）: ヒーローの見出しを2行に（like home. を2行目）、リード文を短縮。Why の「Omotenashi in every detail」を削除。治療カードのタグと説明文を削除。保険カードの注記を「As of now, we only bill TRICARE directly. We do not accept Japanese health insurance.」に変更。院長紹介の経歴文を削除。Torii の見出しを「Medical & dental, in one location」に。駐車場を「(not validated)」に。地図の「P」を削除
